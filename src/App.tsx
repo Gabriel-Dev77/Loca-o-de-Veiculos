@@ -1,10 +1,19 @@
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { Navbar } from "./components/Navbar";
+import { Home } from "./pages/Home";
+
 function App() {
   return (
-    <div className="container mt-4">
-      <h1 className="text-primary">Locadora de Veículos</h1>
-      <button className="btn btn-success">Bootstrap funcionando</button>
-    </div>
-  )
+    <BrowserRouter>
+      <Navbar />
+      <main className="container py-4">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="*" element={<Home />} />
+        </Routes>
+      </main>
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
