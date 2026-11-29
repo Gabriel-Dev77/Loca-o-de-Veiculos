@@ -1,11 +1,10 @@
-
 function App() {
- 
-
   return (
-    <>
-      <h1>Olá, seja bem vindo ao curso de react!</h1>
-    </>
+    <div className="container mt-4">
+      <h1 className="text-primary">Locadora de Veículos</h1>
+      <button className="btn btn-success">Bootstrap funcionando</button>
+    </div>
   )
 }
+
 export default App
