@@ -1,75 +1,59 @@
-# React + TypeScript + Vite
+# Locadora de Veículos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Aluno:** Gabriel Pereira Oliveira
+**Curso:** Análise e Desenvolvimento de Sistemas — PUC Goiás
 
-Currently, two official plugins are available:
+## Descrição
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Aplicação web para gerenciar uma locadora de veículos, desenvolvida em **React + TypeScript** com **Bootstrap** e uma API REST simulada pelo **JSON Server**.
 
-## React Compiler
+Funcionalidades:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Cadastro de marcas, categorias (com valor da diária), modelos, veículos, manutenções e clientes;
+- Registro de locações com cálculo automático do valor (nº de diárias × diária da categoria);
+- Geração automática do contrato e da vistoria de retirada;
+- Devolução com vistoria, recálculo do valor e atualização da quilometragem do veículo;
+- Registro de vários pagamentos por locação e emissão de nota fiscal;
+- Listagem de locações com filtro por status e cliente;
+- Situação de cada veículo (disponível, locado ou em manutenção);
+- Regras de negócio: veículo locado não pode ser locado de novo, CNH vencida bloqueia a locação, km de devolução não pode ser menor que a de retirada, nota fiscal só para locação finalizada e registros com dependentes não podem ser excluídos.
 
-## Expanding the ESLint configuration
+## Tecnologias
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+React · TypeScript · Vite · React Router · Bootstrap · Bootstrap Icons · Axios · JSON Server
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Estrutura
 
 ```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+src/
+├── components/   # Button, Input, Select, TextArea, Table<T>, Modal, Alert, Navbar, Card
+├── models/       # interfaces das entidades, valores iniciais e funções auxiliares
+├── pages/        # telas (marcas, categorias, modelos, veiculos, manutencoes, clientes, locacoes)
+├── service/      # api.ts (Axios) e um serviço por entidade
+├── App.tsx       # rotas
+└── main.tsx
 ```
+
+## Como executar
+
+```bash
+npm install
+npm run server   # API em http://localhost:3001
+npm run dev      # aplicação em http://localhost:5173
+```
+
+Os dois comandos precisam ficar rodando ao mesmo tempo (em terminais separados).
+
+## Telas
+
+### Página inicial
+![Página inicial](docs/home.png)
+
+### Veículos
+![Veículos](docs/veiculos.png)
+
+### Nova locação
+![Nova locação](docs/nova-locacao.png)
+
+### Detalhes da locação
+![Detalhes da locação](docs/detalhe-locacao.png)
