@@ -1,0 +1,33 @@
+{
+  "marcas": [
+    { "id": "1", "nome": "Volkswagen" },
+    { "id": "2", "nome": "Fiat" },
+    { "id": "3", "nome": "Toyota" }
+  ],
+  "categorias": [
+    { "id": "1", "nome": "Econômico", "valorLocacao": 120.0 },
+    { "id": "2", "nome": "Intermediário", "valorLocacao": 180.0 },
+    { "id": "3", "nome": "SUV", "valorLocacao": 290.0 }
+  ],
+  "modelos": [
+    { "id": "1", "nome": "Gol", "ano": 2024, "marcaId": "1", "categoriaId": "1" },
+    { "id": "2", "nome": "Cronos", "ano": 2024, "marcaId": "2", "categoriaId": "2" },
+    { "id": "3", "nome": "Corolla Cross", "ano": 2025, "marcaId": "3", "categoriaId": "3" }
+  ],
+  "veiculos": [
+    { "id": "1", "chassi": "9BWZZZ377VT004251", "placa": "ABC1D23", "anoFabricacao": 2024, "cor": "Prata", "kmRodado": 15000, "modeloId": "1" },
+    { "id": "2", "chassi": "9BD358A1NPYJ12345", "placa": "DEF4G56", "anoFabricacao": 2024, "cor": "Branco", "kmRodado": 8200, "modeloId": "2" },
+    { "id": "3", "chassi": "9BRKZAAG0R0123456", "placa": "GHI7J89", "anoFabricacao": 2025, "cor": "Preto", "kmRodado": 3100, "modeloId": "3" }
+  ],
+  "manutencoes": [],
+  "clientes": [
+    { "id": "1", "nome": "Ana Souza", "cpf": "123.456.789-00", "cnh": "01234567890", "validadeCnh": "2029-05-10", "telefone": "(62) 99999-1111", "email": "ana@email.com", "endereco": "Rua 10, Setor Oeste, Goiânia" },
+    { "id": "2", "nome": "Bruno Lima", "cpf": "987.654.321-00", "cnh": "09876543210", "validadeCnh": "2028-11-20", "telefone": "(62) 98888-2222", "email": "bruno@email.com", "endereco": "Av. T-63, Setor Bueno, Goiânia" },
+    { "id": "3", "nome": "Carla Dias", "cpf": "111.222.333-44", "cnh": "11122233344", "validadeCnh": "2024-01-15", "telefone": "(62) 97777-3333", "email": "carla@email.com", "endereco": "Rua 1, Centro, Goiânia" }
+  ],
+  "locacoes": [],
+  "contratos": [],
+  "vistorias": [],
+  "pagamentos": [],
+  "notasFiscais": []
+}
