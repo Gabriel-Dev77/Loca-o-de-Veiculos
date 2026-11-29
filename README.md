@@ -18,6 +18,20 @@ Funcionalidades:
 - Situação de cada veículo (disponível, locado ou em manutenção);
 - Regras de negócio: veículo locado não pode ser locado de novo, CNH vencida bloqueia a locação, km de devolução não pode ser menor que a de retirada, nota fiscal só para locação finalizada e registros com dependentes não podem ser excluídos.
 
+## Telas
+
+### Início
+![Início](docs/home.png)
+
+### Veículos
+![Veículos](docs/veiculos.png)
+
+### Nova locação
+![Nova locação](docs/nova-locacao.png)
+
+### Detalhe da locação
+![Detalhe da locação](docs/detalhe-locacao.png)
+
 ## Tecnologias
 
 React · TypeScript · Vite · React Router · Bootstrap · Bootstrap Icons · Axios · JSON Server
