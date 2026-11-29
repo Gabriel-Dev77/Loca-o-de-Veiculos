@@ -1,7 +1,7 @@
 # Locadora de Veículos
 
 **Aluno:** Gabriel Pereira Oliveira
-**Curso:** Análise e Desenvolvimento de Sistemas — PUC Goiás
+**Curso:** Tecnologia da Construção de Software I — PUC Goiás
 
 ## Descrição
 
@@ -17,20 +17,6 @@ Funcionalidades:
 - Listagem de locações com filtro por status e cliente;
 - Situação de cada veículo (disponível, locado ou em manutenção);
 - Regras de negócio: veículo locado não pode ser locado de novo, CNH vencida bloqueia a locação, km de devolução não pode ser menor que a de retirada, nota fiscal só para locação finalizada e registros com dependentes não podem ser excluídos.
-
-## Telas
-
-### Início
-![Início](docs/home.png)
-
-### Veículos
-![Veículos](docs/veiculos.png)
-
-### Nova locação
-![Nova locação](docs/nova-locacao.png)
-
-### Detalhe da locação
-![Detalhe da locação](docs/detalhe-locacao.png)
 
 ## Tecnologias
 
@@ -55,3 +41,19 @@ npm install
 npm run server   # API em http://localhost:3001
 npm run dev      # aplicação em http://localhost:5173
 ```
+
+Os dois comandos precisam ficar rodando ao mesmo tempo (em terminais separados).
+
+## Telas
+
+### Página inicial
+![Página inicial](docs/home.png)
+
+### Veículos
+![Veículos](docs/veiculos.png)
+
+### Nova locação
+![Nova locação](docs/nova-locacao.png)
+
+### Detalhes da locação
+![Detalhes da locação](docs/detalhe-locacao.png)
