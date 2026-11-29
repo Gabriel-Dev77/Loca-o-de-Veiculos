@@ -41,19 +41,3 @@ npm install
 npm run server   # API em http://localhost:3001
 npm run dev      # aplicação em http://localhost:5173
 ```
-
-Os dois comandos precisam ficar rodando ao mesmo tempo (em terminais separados).
-
-## Telas
-
-### Página inicial
-![Página inicial](docs/home.png)
-
-### Veículos
-![Veículos](docs/veiculos.png)
-
-### Nova locação
-![Nova locação](docs/nova-locacao.png)
-
-### Detalhes da locação
-![Detalhes da locação](docs/detalhe-locacao.png)
