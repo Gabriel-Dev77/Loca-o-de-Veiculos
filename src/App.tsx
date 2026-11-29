@@ -1,5 +1,5 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import { Navbar } from "./components/Navbar";
+import { Sidebar } from "./components/Sidebar";
 import { Home } from "./pages/Home";
 import { MarcaForm } from "./pages/marcas/MarcaForm";
 import { MarcaList } from "./pages/marcas/MarcaList";
@@ -22,8 +22,9 @@ import { PagamentoForm } from "./pages/locacoes/PagamentoForm";
 function App() {
   return (
     <BrowserRouter>
-      <Navbar />
-      <main className="container py-4">
+      <div className="app">
+      <Sidebar />
+      <main className="app-main">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/marcas" element={<MarcaList />} />
@@ -52,6 +53,7 @@ function App() {
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
+      </div>
     </BrowserRouter>
   );
 }

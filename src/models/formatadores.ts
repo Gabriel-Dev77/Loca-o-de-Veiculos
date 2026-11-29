@@ -36,3 +36,9 @@ export function formatarDataHora(data?: string): string {
 export function paraOpcoes(rotulos: Record<string, string>): { value: string; label: string }[] {
   return Object.entries(rotulos).map(([value, label]) => ({ value, label }));
 }
+
+/** "Ana Souza" -> "AS" */
+export function iniciais(nome: string): string {
+  const partes = nome.trim().split(/\s+/);
+  return ((partes[0]?.[0] ?? "") + (partes.length > 1 ? partes[partes.length - 1][0] : "")).toUpperCase();
+}

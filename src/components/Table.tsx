@@ -27,9 +27,9 @@ export function Table<T extends { id?: string }>({
   const temAcoes = Boolean(onEdit || onDelete || extraActions);
 
   return (
-    <div className="table-responsive">
-      <table className="table table-striped table-hover align-middle">
-        <thead className="table-dark">
+    <div className="tabela-card table-responsive">
+      <table className="table table-hover align-middle">
+        <thead>
           <tr>
             {columns.map((coluna) => (
               <th key={coluna.titulo}>{coluna.titulo}</th>
@@ -55,10 +55,10 @@ export function Table<T extends { id?: string }>({
                   <div className="d-inline-flex gap-1 flex-wrap justify-content-end">
                     {extraActions?.(item)}
                     {onEdit && (
-                      <Button label="Editar" icon="pencil" size="sm" variant="warning" onClick={() => onEdit(item)} />
+                      <Button label="Editar" icon="pencil" iconOnly variant="light" onClick={() => onEdit(item)} />
                     )}
                     {onDelete && (
-                      <Button label="Excluir" icon="trash" size="sm" variant="danger" onClick={() => onDelete(item)} />
+                      <Button label="Excluir" icon="trash" iconOnly variant="soft-danger" onClick={() => onDelete(item)} />
                     )}
                   </div>
                 </td>

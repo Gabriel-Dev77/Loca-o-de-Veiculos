@@ -107,7 +107,7 @@ export function LocacaoList() {
           { titulo: "Valor", render: (l) => formatarMoeda(l.valorTotal) },
           {
             titulo: "Status",
-            render: (l) => <span className={`badge text-bg-${corStatusLocacao[l.status]}`}>{statusLocacaoLabel[l.status]}</span>,
+            render: (l) => <span className={`badge-suave badge-suave-${corStatusLocacao[l.status]}`}>{statusLocacaoLabel[l.status]}</span>,
           },
         ]}
         data={locacoes}
